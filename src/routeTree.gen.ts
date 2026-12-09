@@ -10,7 +10,9 @@
 
 import { Route as rootRouteImport } from './routes/__root'
 import { Route as IndexRouteImport } from './routes/index'
+import { Route as AvidockRouteImport } from './routes/avidock'
 import { Route as AviopsRouteImport } from './routes/aviops'
+import { Route as AvipilotRouteImport } from './routes/avipilot'
 import { Route as ComplianceRouteImport } from './routes/compliance'
 import { Route as GalleriRouteImport } from './routes/galleri'
 import { Route as IntegrasjonerRouteImport } from './routes/integrasjoner'
@@ -34,7 +36,9 @@ import { Route as ButikkCheckoutRouteImport } from './routes/butikk.checkout'
 import { Route as ButikkTakkRouteImport } from './routes/butikk.takk'
 import { Route as DaIndexRouteImport } from './routes/da.index'
 import { Route as DaAboutRouteImport } from './routes/da.about'
+import { Route as DaAvidockRouteImport } from './routes/da.avidock'
 import { Route as DaAviopsRouteImport } from './routes/da.aviops'
+import { Route as DaAvipilotRouteImport } from './routes/da.avipilot'
 import { Route as DaComplianceRouteImport } from './routes/da.compliance'
 import { Route as DaDroneFleetManagementRouteImport } from './routes/da.drone-fleet-management'
 import { Route as DaDroneSafetyManagementSystemRouteImport } from './routes/da.drone-safety-management-system'
@@ -56,7 +60,9 @@ import { Route as DaSoraRiskAssessmentRouteImport } from './routes/da.sora-risk-
 import { Route as DaStatistikkRouteImport } from './routes/da.statistikk'
 import { Route as DeIndexRouteImport } from './routes/de.index'
 import { Route as DeAboutRouteImport } from './routes/de.about'
+import { Route as DeAvidockRouteImport } from './routes/de.avidock'
 import { Route as DeAviopsRouteImport } from './routes/de.aviops'
+import { Route as DeAvipilotRouteImport } from './routes/de.avipilot'
 import { Route as DeComplianceRouteImport } from './routes/de.compliance'
 import { Route as DeDroneFleetManagementRouteImport } from './routes/de.drone-fleet-management'
 import { Route as DeDroneSafetyManagementSystemRouteImport } from './routes/de.drone-safety-management-system'
@@ -78,7 +84,9 @@ import { Route as DeSoraRiskAssessmentRouteImport } from './routes/de.sora-risk-
 import { Route as DeStatistikkRouteImport } from './routes/de.statistikk'
 import { Route as EnIndexRouteImport } from './routes/en.index'
 import { Route as EnAboutRouteImport } from './routes/en.about'
+import { Route as EnAvidockRouteImport } from './routes/en.avidock'
 import { Route as EnAviopsRouteImport } from './routes/en.aviops'
+import { Route as EnAvipilotRouteImport } from './routes/en.avipilot'
 import { Route as EnComplianceRouteImport } from './routes/en.compliance'
 import { Route as EnDroneFleetManagementRouteImport } from './routes/en.drone-fleet-management'
 import { Route as EnDroneSafetyManagementSystemRouteImport } from './routes/en.drone-safety-management-system'
@@ -100,7 +108,9 @@ import { Route as EnSoraRiskAssessmentRouteImport } from './routes/en.sora-risk-
 import { Route as EnStatistikkRouteImport } from './routes/en.statistikk'
 import { Route as FiIndexRouteImport } from './routes/fi.index'
 import { Route as FiAboutRouteImport } from './routes/fi.about'
+import { Route as FiAvidockRouteImport } from './routes/fi.avidock'
 import { Route as FiAviopsRouteImport } from './routes/fi.aviops'
+import { Route as FiAvipilotRouteImport } from './routes/fi.avipilot'
 import { Route as FiComplianceRouteImport } from './routes/fi.compliance'
 import { Route as FiDroneFleetManagementRouteImport } from './routes/fi.drone-fleet-management'
 import { Route as FiDroneSafetyManagementSystemRouteImport } from './routes/fi.drone-safety-management-system'
@@ -122,7 +132,9 @@ import { Route as FiSoraRiskAssessmentRouteImport } from './routes/fi.sora-risk-
 import { Route as FiStatistikkRouteImport } from './routes/fi.statistikk'
 import { Route as NlIndexRouteImport } from './routes/nl.index'
 import { Route as NlAboutRouteImport } from './routes/nl.about'
+import { Route as NlAvidockRouteImport } from './routes/nl.avidock'
 import { Route as NlAviopsRouteImport } from './routes/nl.aviops'
+import { Route as NlAvipilotRouteImport } from './routes/nl.avipilot'
 import { Route as NlComplianceRouteImport } from './routes/nl.compliance'
 import { Route as NlDroneFleetManagementRouteImport } from './routes/nl.drone-fleet-management'
 import { Route as NlDroneSafetyManagementSystemRouteImport } from './routes/nl.drone-safety-management-system'
@@ -144,7 +156,9 @@ import { Route as NlSoraRiskAssessmentRouteImport } from './routes/nl.sora-risk-
 import { Route as NlStatistikkRouteImport } from './routes/nl.statistikk'
 import { Route as PlIndexRouteImport } from './routes/pl.index'
 import { Route as PlAboutRouteImport } from './routes/pl.about'
+import { Route as PlAvidockRouteImport } from './routes/pl.avidock'
 import { Route as PlAviopsRouteImport } from './routes/pl.aviops'
+import { Route as PlAvipilotRouteImport } from './routes/pl.avipilot'
 import { Route as PlComplianceRouteImport } from './routes/pl.compliance'
 import { Route as PlDroneFleetManagementRouteImport } from './routes/pl.drone-fleet-management'
 import { Route as PlDroneSafetyManagementSystemRouteImport } from './routes/pl.drone-safety-management-system'
@@ -167,7 +181,9 @@ import { Route as PlStatistikkRouteImport } from './routes/pl.statistikk'
 import { Route as ProductHandleRouteImport } from './routes/product.$handle'
 import { Route as SvIndexRouteImport } from './routes/sv.index'
 import { Route as SvAboutRouteImport } from './routes/sv.about'
+import { Route as SvAvidockRouteImport } from './routes/sv.avidock'
 import { Route as SvAviopsRouteImport } from './routes/sv.aviops'
+import { Route as SvAvipilotRouteImport } from './routes/sv.avipilot'
 import { Route as SvComplianceRouteImport } from './routes/sv.compliance'
 import { Route as SvDroneFleetManagementRouteImport } from './routes/sv.drone-fleet-management'
 import { Route as SvDroneSafetyManagementSystemRouteImport } from './routes/sv.drone-safety-management-system'
@@ -242,9 +258,19 @@ const IndexRoute = IndexRouteImport.update({
   path: '/',
   getParentRoute: () => rootRouteImport,
 } as any)
+const AvidockRoute = AvidockRouteImport.update({
+  id: '/avidock',
+  path: '/avidock',
+  getParentRoute: () => rootRouteImport,
+} as any)
 const AviopsRoute = AviopsRouteImport.update({
   id: '/aviops',
   path: '/aviops',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const AvipilotRoute = AvipilotRouteImport.update({
+  id: '/avipilot',
+  path: '/avipilot',
   getParentRoute: () => rootRouteImport,
 } as any)
 const ComplianceRoute = ComplianceRouteImport.update({
@@ -362,9 +388,19 @@ const DaAboutRoute = DaAboutRouteImport.update({
   path: '/da/about',
   getParentRoute: () => rootRouteImport,
 } as any)
+const DaAvidockRoute = DaAvidockRouteImport.update({
+  id: '/da/avidock',
+  path: '/da/avidock',
+  getParentRoute: () => rootRouteImport,
+} as any)
 const DaAviopsRoute = DaAviopsRouteImport.update({
   id: '/da/aviops',
   path: '/da/aviops',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const DaAvipilotRoute = DaAvipilotRouteImport.update({
+  id: '/da/avipilot',
+  path: '/da/avipilot',
   getParentRoute: () => rootRouteImport,
 } as any)
 const DaComplianceRoute = DaComplianceRouteImport.update({
@@ -473,9 +509,19 @@ const DeAboutRoute = DeAboutRouteImport.update({
   path: '/de/about',
   getParentRoute: () => rootRouteImport,
 } as any)
+const DeAvidockRoute = DeAvidockRouteImport.update({
+  id: '/de/avidock',
+  path: '/de/avidock',
+  getParentRoute: () => rootRouteImport,
+} as any)
 const DeAviopsRoute = DeAviopsRouteImport.update({
   id: '/de/aviops',
   path: '/de/aviops',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const DeAvipilotRoute = DeAvipilotRouteImport.update({
+  id: '/de/avipilot',
+  path: '/de/avipilot',
   getParentRoute: () => rootRouteImport,
 } as any)
 const DeComplianceRoute = DeComplianceRouteImport.update({
@@ -584,9 +630,19 @@ const EnAboutRoute = EnAboutRouteImport.update({
   path: '/en/about',
   getParentRoute: () => rootRouteImport,
 } as any)
+const EnAvidockRoute = EnAvidockRouteImport.update({
+  id: '/en/avidock',
+  path: '/en/avidock',
+  getParentRoute: () => rootRouteImport,
+} as any)
 const EnAviopsRoute = EnAviopsRouteImport.update({
   id: '/en/aviops',
   path: '/en/aviops',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const EnAvipilotRoute = EnAvipilotRouteImport.update({
+  id: '/en/avipilot',
+  path: '/en/avipilot',
   getParentRoute: () => rootRouteImport,
 } as any)
 const EnComplianceRoute = EnComplianceRouteImport.update({
@@ -695,9 +751,19 @@ const FiAboutRoute = FiAboutRouteImport.update({
   path: '/fi/about',
   getParentRoute: () => rootRouteImport,
 } as any)
+const FiAvidockRoute = FiAvidockRouteImport.update({
+  id: '/fi/avidock',
+  path: '/fi/avidock',
+  getParentRoute: () => rootRouteImport,
+} as any)
 const FiAviopsRoute = FiAviopsRouteImport.update({
   id: '/fi/aviops',
   path: '/fi/aviops',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const FiAvipilotRoute = FiAvipilotRouteImport.update({
+  id: '/fi/avipilot',
+  path: '/fi/avipilot',
   getParentRoute: () => rootRouteImport,
 } as any)
 const FiComplianceRoute = FiComplianceRouteImport.update({
@@ -806,9 +872,19 @@ const NlAboutRoute = NlAboutRouteImport.update({
   path: '/nl/about',
   getParentRoute: () => rootRouteImport,
 } as any)
+const NlAvidockRoute = NlAvidockRouteImport.update({
+  id: '/nl/avidock',
+  path: '/nl/avidock',
+  getParentRoute: () => rootRouteImport,
+} as any)
 const NlAviopsRoute = NlAviopsRouteImport.update({
   id: '/nl/aviops',
   path: '/nl/aviops',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const NlAvipilotRoute = NlAvipilotRouteImport.update({
+  id: '/nl/avipilot',
+  path: '/nl/avipilot',
   getParentRoute: () => rootRouteImport,
 } as any)
 const NlComplianceRoute = NlComplianceRouteImport.update({
@@ -917,9 +993,19 @@ const PlAboutRoute = PlAboutRouteImport.update({
   path: '/pl/about',
   getParentRoute: () => rootRouteImport,
 } as any)
+const PlAvidockRoute = PlAvidockRouteImport.update({
+  id: '/pl/avidock',
+  path: '/pl/avidock',
+  getParentRoute: () => rootRouteImport,
+} as any)
 const PlAviopsRoute = PlAviopsRouteImport.update({
   id: '/pl/aviops',
   path: '/pl/aviops',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const PlAvipilotRoute = PlAvipilotRouteImport.update({
+  id: '/pl/avipilot',
+  path: '/pl/avipilot',
   getParentRoute: () => rootRouteImport,
 } as any)
 const PlComplianceRoute = PlComplianceRouteImport.update({
@@ -1033,9 +1119,19 @@ const SvAboutRoute = SvAboutRouteImport.update({
   path: '/sv/about',
   getParentRoute: () => rootRouteImport,
 } as any)
+const SvAvidockRoute = SvAvidockRouteImport.update({
+  id: '/sv/avidock',
+  path: '/sv/avidock',
+  getParentRoute: () => rootRouteImport,
+} as any)
 const SvAviopsRoute = SvAviopsRouteImport.update({
   id: '/sv/aviops',
   path: '/sv/aviops',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const SvAvipilotRoute = SvAvipilotRouteImport.update({
+  id: '/sv/avipilot',
+  path: '/sv/avipilot',
   getParentRoute: () => rootRouteImport,
 } as any)
 const SvComplianceRoute = SvComplianceRouteImport.update({
@@ -1382,7 +1478,9 @@ const SvProductHandleRoute = SvProductHandleRouteImport.update({
 
 export interface FileRoutesByFullPath {
   '/': typeof IndexRoute
+  '/avidock': typeof AvidockRoute
   '/aviops': typeof AviopsRoute
+  '/avipilot': typeof AvipilotRoute
   '/compliance': typeof ComplianceRoute
   '/galleri': typeof GalleriRoute
   '/integrasjoner': typeof IntegrasjonerRoute
@@ -1403,7 +1501,9 @@ export interface FileRoutesByFullPath {
   '/butikk/checkout': typeof ButikkCheckoutRoute
   '/butikk/takk': typeof ButikkTakkRoute
   '/da/about': typeof DaAboutRoute
+  '/da/avidock': typeof DaAvidockRoute
   '/da/aviops': typeof DaAviopsRoute
+  '/da/avipilot': typeof DaAvipilotRoute
   '/da/compliance': typeof DaComplianceRoute
   '/da/drone-fleet-management': typeof DaDroneFleetManagementRoute
   '/da/drone-safety-management-system': typeof DaDroneSafetyManagementSystemRoute
@@ -1424,7 +1524,9 @@ export interface FileRoutesByFullPath {
   '/da/sora-risk-assessment': typeof DaSoraRiskAssessmentRoute
   '/da/statistikk': typeof DaStatistikkRoute
   '/de/about': typeof DeAboutRoute
+  '/de/avidock': typeof DeAvidockRoute
   '/de/aviops': typeof DeAviopsRoute
+  '/de/avipilot': typeof DeAvipilotRoute
   '/de/compliance': typeof DeComplianceRoute
   '/de/drone-fleet-management': typeof DeDroneFleetManagementRoute
   '/de/drone-safety-management-system': typeof DeDroneSafetyManagementSystemRoute
@@ -1445,7 +1547,9 @@ export interface FileRoutesByFullPath {
   '/de/sora-risk-assessment': typeof DeSoraRiskAssessmentRoute
   '/de/statistikk': typeof DeStatistikkRoute
   '/en/about': typeof EnAboutRoute
+  '/en/avidock': typeof EnAvidockRoute
   '/en/aviops': typeof EnAviopsRoute
+  '/en/avipilot': typeof EnAvipilotRoute
   '/en/compliance': typeof EnComplianceRoute
   '/en/drone-fleet-management': typeof EnDroneFleetManagementRoute
   '/en/drone-safety-management-system': typeof EnDroneSafetyManagementSystemRoute
@@ -1466,7 +1570,9 @@ export interface FileRoutesByFullPath {
   '/en/sora-risk-assessment': typeof EnSoraRiskAssessmentRoute
   '/en/statistikk': typeof EnStatistikkRoute
   '/fi/about': typeof FiAboutRoute
+  '/fi/avidock': typeof FiAvidockRoute
   '/fi/aviops': typeof FiAviopsRoute
+  '/fi/avipilot': typeof FiAvipilotRoute
   '/fi/compliance': typeof FiComplianceRoute
   '/fi/drone-fleet-management': typeof FiDroneFleetManagementRoute
   '/fi/drone-safety-management-system': typeof FiDroneSafetyManagementSystemRoute
@@ -1487,7 +1593,9 @@ export interface FileRoutesByFullPath {
   '/fi/sora-risk-assessment': typeof FiSoraRiskAssessmentRoute
   '/fi/statistikk': typeof FiStatistikkRoute
   '/nl/about': typeof NlAboutRoute
+  '/nl/avidock': typeof NlAvidockRoute
   '/nl/aviops': typeof NlAviopsRoute
+  '/nl/avipilot': typeof NlAvipilotRoute
   '/nl/compliance': typeof NlComplianceRoute
   '/nl/drone-fleet-management': typeof NlDroneFleetManagementRoute
   '/nl/drone-safety-management-system': typeof NlDroneSafetyManagementSystemRoute
@@ -1508,7 +1616,9 @@ export interface FileRoutesByFullPath {
   '/nl/sora-risk-assessment': typeof NlSoraRiskAssessmentRoute
   '/nl/statistikk': typeof NlStatistikkRoute
   '/pl/about': typeof PlAboutRoute
+  '/pl/avidock': typeof PlAvidockRoute
   '/pl/aviops': typeof PlAviopsRoute
+  '/pl/avipilot': typeof PlAvipilotRoute
   '/pl/compliance': typeof PlComplianceRoute
   '/pl/drone-fleet-management': typeof PlDroneFleetManagementRoute
   '/pl/drone-safety-management-system': typeof PlDroneSafetyManagementSystemRoute
@@ -1530,7 +1640,9 @@ export interface FileRoutesByFullPath {
   '/pl/statistikk': typeof PlStatistikkRoute
   '/product/$handle': typeof ProductHandleRoute
   '/sv/about': typeof SvAboutRoute
+  '/sv/avidock': typeof SvAvidockRoute
   '/sv/aviops': typeof SvAviopsRoute
+  '/sv/avipilot': typeof SvAvipilotRoute
   '/sv/compliance': typeof SvComplianceRoute
   '/sv/drone-fleet-management': typeof SvDroneFleetManagementRoute
   '/sv/drone-safety-management-system': typeof SvDroneSafetyManagementSystemRoute
@@ -1611,7 +1723,9 @@ export interface FileRoutesByFullPath {
 }
 export interface FileRoutesByTo {
   '/': typeof IndexRoute
+  '/avidock': typeof AvidockRoute
   '/aviops': typeof AviopsRoute
+  '/avipilot': typeof AvipilotRoute
   '/compliance': typeof ComplianceRoute
   '/galleri': typeof GalleriRoute
   '/integrasjoner': typeof IntegrasjonerRoute
@@ -1632,7 +1746,9 @@ export interface FileRoutesByTo {
   '/butikk/checkout': typeof ButikkCheckoutRoute
   '/butikk/takk': typeof ButikkTakkRoute
   '/da/about': typeof DaAboutRoute
+  '/da/avidock': typeof DaAvidockRoute
   '/da/aviops': typeof DaAviopsRoute
+  '/da/avipilot': typeof DaAvipilotRoute
   '/da/compliance': typeof DaComplianceRoute
   '/da/drone-fleet-management': typeof DaDroneFleetManagementRoute
   '/da/drone-safety-management-system': typeof DaDroneSafetyManagementSystemRoute
@@ -1653,7 +1769,9 @@ export interface FileRoutesByTo {
   '/da/sora-risk-assessment': typeof DaSoraRiskAssessmentRoute
   '/da/statistikk': typeof DaStatistikkRoute
   '/de/about': typeof DeAboutRoute
+  '/de/avidock': typeof DeAvidockRoute
   '/de/aviops': typeof DeAviopsRoute
+  '/de/avipilot': typeof DeAvipilotRoute
   '/de/compliance': typeof DeComplianceRoute
   '/de/drone-fleet-management': typeof DeDroneFleetManagementRoute
   '/de/drone-safety-management-system': typeof DeDroneSafetyManagementSystemRoute
@@ -1674,7 +1792,9 @@ export interface FileRoutesByTo {
   '/de/sora-risk-assessment': typeof DeSoraRiskAssessmentRoute
   '/de/statistikk': typeof DeStatistikkRoute
   '/en/about': typeof EnAboutRoute
+  '/en/avidock': typeof EnAvidockRoute
   '/en/aviops': typeof EnAviopsRoute
+  '/en/avipilot': typeof EnAvipilotRoute
   '/en/compliance': typeof EnComplianceRoute
   '/en/drone-fleet-management': typeof EnDroneFleetManagementRoute
   '/en/drone-safety-management-system': typeof EnDroneSafetyManagementSystemRoute
@@ -1695,7 +1815,9 @@ export interface FileRoutesByTo {
   '/en/sora-risk-assessment': typeof EnSoraRiskAssessmentRoute
   '/en/statistikk': typeof EnStatistikkRoute
   '/fi/about': typeof FiAboutRoute
+  '/fi/avidock': typeof FiAvidockRoute
   '/fi/aviops': typeof FiAviopsRoute
+  '/fi/avipilot': typeof FiAvipilotRoute
   '/fi/compliance': typeof FiComplianceRoute
   '/fi/drone-fleet-management': typeof FiDroneFleetManagementRoute
   '/fi/drone-safety-management-system': typeof FiDroneSafetyManagementSystemRoute
@@ -1716,7 +1838,9 @@ export interface FileRoutesByTo {
   '/fi/sora-risk-assessment': typeof FiSoraRiskAssessmentRoute
   '/fi/statistikk': typeof FiStatistikkRoute
   '/nl/about': typeof NlAboutRoute
+  '/nl/avidock': typeof NlAvidockRoute
   '/nl/aviops': typeof NlAviopsRoute
+  '/nl/avipilot': typeof NlAvipilotRoute
   '/nl/compliance': typeof NlComplianceRoute
   '/nl/drone-fleet-management': typeof NlDroneFleetManagementRoute
   '/nl/drone-safety-management-system': typeof NlDroneSafetyManagementSystemRoute
@@ -1737,7 +1861,9 @@ export interface FileRoutesByTo {
   '/nl/sora-risk-assessment': typeof NlSoraRiskAssessmentRoute
   '/nl/statistikk': typeof NlStatistikkRoute
   '/pl/about': typeof PlAboutRoute
+  '/pl/avidock': typeof PlAvidockRoute
   '/pl/aviops': typeof PlAviopsRoute
+  '/pl/avipilot': typeof PlAvipilotRoute
   '/pl/compliance': typeof PlComplianceRoute
   '/pl/drone-fleet-management': typeof PlDroneFleetManagementRoute
   '/pl/drone-safety-management-system': typeof PlDroneSafetyManagementSystemRoute
@@ -1759,7 +1885,9 @@ export interface FileRoutesByTo {
   '/pl/statistikk': typeof PlStatistikkRoute
   '/product/$handle': typeof ProductHandleRoute
   '/sv/about': typeof SvAboutRoute
+  '/sv/avidock': typeof SvAvidockRoute
   '/sv/aviops': typeof SvAviopsRoute
+  '/sv/avipilot': typeof SvAvipilotRoute
   '/sv/compliance': typeof SvComplianceRoute
   '/sv/drone-fleet-management': typeof SvDroneFleetManagementRoute
   '/sv/drone-safety-management-system': typeof SvDroneSafetyManagementSystemRoute
@@ -1841,7 +1969,9 @@ export interface FileRoutesByTo {
 export interface FileRoutesById {
   __root__: typeof rootRouteImport
   '/': typeof IndexRoute
+  '/avidock': typeof AvidockRoute
   '/aviops': typeof AviopsRoute
+  '/avipilot': typeof AvipilotRoute
   '/compliance': typeof ComplianceRoute
   '/galleri': typeof GalleriRoute
   '/integrasjoner': typeof IntegrasjonerRoute
@@ -1862,7 +1992,9 @@ export interface FileRoutesById {
   '/butikk/checkout': typeof ButikkCheckoutRoute
   '/butikk/takk': typeof ButikkTakkRoute
   '/da/about': typeof DaAboutRoute
+  '/da/avidock': typeof DaAvidockRoute
   '/da/aviops': typeof DaAviopsRoute
+  '/da/avipilot': typeof DaAvipilotRoute
   '/da/compliance': typeof DaComplianceRoute
   '/da/drone-fleet-management': typeof DaDroneFleetManagementRoute
   '/da/drone-safety-management-system': typeof DaDroneSafetyManagementSystemRoute
@@ -1883,7 +2015,9 @@ export interface FileRoutesById {
   '/da/sora-risk-assessment': typeof DaSoraRiskAssessmentRoute
   '/da/statistikk': typeof DaStatistikkRoute
   '/de/about': typeof DeAboutRoute
+  '/de/avidock': typeof DeAvidockRoute
   '/de/aviops': typeof DeAviopsRoute
+  '/de/avipilot': typeof DeAvipilotRoute
   '/de/compliance': typeof DeComplianceRoute
   '/de/drone-fleet-management': typeof DeDroneFleetManagementRoute
   '/de/drone-safety-management-system': typeof DeDroneSafetyManagementSystemRoute
@@ -1904,7 +2038,9 @@ export interface FileRoutesById {
   '/de/sora-risk-assessment': typeof DeSoraRiskAssessmentRoute
   '/de/statistikk': typeof DeStatistikkRoute
   '/en/about': typeof EnAboutRoute
+  '/en/avidock': typeof EnAvidockRoute
   '/en/aviops': typeof EnAviopsRoute
+  '/en/avipilot': typeof EnAvipilotRoute
   '/en/compliance': typeof EnComplianceRoute
   '/en/drone-fleet-management': typeof EnDroneFleetManagementRoute
   '/en/drone-safety-management-system': typeof EnDroneSafetyManagementSystemRoute
@@ -1925,7 +2061,9 @@ export interface FileRoutesById {
   '/en/sora-risk-assessment': typeof EnSoraRiskAssessmentRoute
   '/en/statistikk': typeof EnStatistikkRoute
   '/fi/about': typeof FiAboutRoute
+  '/fi/avidock': typeof FiAvidockRoute
   '/fi/aviops': typeof FiAviopsRoute
+  '/fi/avipilot': typeof FiAvipilotRoute
   '/fi/compliance': typeof FiComplianceRoute
   '/fi/drone-fleet-management': typeof FiDroneFleetManagementRoute
   '/fi/drone-safety-management-system': typeof FiDroneSafetyManagementSystemRoute
@@ -1946,7 +2084,9 @@ export interface FileRoutesById {
   '/fi/sora-risk-assessment': typeof FiSoraRiskAssessmentRoute
   '/fi/statistikk': typeof FiStatistikkRoute
   '/nl/about': typeof NlAboutRoute
+  '/nl/avidock': typeof NlAvidockRoute
   '/nl/aviops': typeof NlAviopsRoute
+  '/nl/avipilot': typeof NlAvipilotRoute
   '/nl/compliance': typeof NlComplianceRoute
   '/nl/drone-fleet-management': typeof NlDroneFleetManagementRoute
   '/nl/drone-safety-management-system': typeof NlDroneSafetyManagementSystemRoute
@@ -1967,7 +2107,9 @@ export interface FileRoutesById {
   '/nl/sora-risk-assessment': typeof NlSoraRiskAssessmentRoute
   '/nl/statistikk': typeof NlStatistikkRoute
   '/pl/about': typeof PlAboutRoute
+  '/pl/avidock': typeof PlAvidockRoute
   '/pl/aviops': typeof PlAviopsRoute
+  '/pl/avipilot': typeof PlAvipilotRoute
   '/pl/compliance': typeof PlComplianceRoute
   '/pl/drone-fleet-management': typeof PlDroneFleetManagementRoute
   '/pl/drone-safety-management-system': typeof PlDroneSafetyManagementSystemRoute
@@ -1989,7 +2131,9 @@ export interface FileRoutesById {
   '/pl/statistikk': typeof PlStatistikkRoute
   '/product/$handle': typeof ProductHandleRoute
   '/sv/about': typeof SvAboutRoute
+  '/sv/avidock': typeof SvAvidockRoute
   '/sv/aviops': typeof SvAviopsRoute
+  '/sv/avipilot': typeof SvAvipilotRoute
   '/sv/compliance': typeof SvComplianceRoute
   '/sv/drone-fleet-management': typeof SvDroneFleetManagementRoute
   '/sv/drone-safety-management-system': typeof SvDroneSafetyManagementSystemRoute
@@ -2072,7 +2216,9 @@ export interface FileRouteTypes {
   fileRoutesByFullPath: FileRoutesByFullPath
   fullPaths:
     | '/'
+    | '/avidock'
     | '/aviops'
+    | '/avipilot'
     | '/compliance'
     | '/galleri'
     | '/integrasjoner'
@@ -2093,7 +2239,9 @@ export interface FileRouteTypes {
     | '/butikk/checkout'
     | '/butikk/takk'
     | '/da/about'
+    | '/da/avidock'
     | '/da/aviops'
+    | '/da/avipilot'
     | '/da/compliance'
     | '/da/drone-fleet-management'
     | '/da/drone-safety-management-system'
@@ -2114,7 +2262,9 @@ export interface FileRouteTypes {
     | '/da/sora-risk-assessment'
     | '/da/statistikk'
     | '/de/about'
+    | '/de/avidock'
     | '/de/aviops'
+    | '/de/avipilot'
     | '/de/compliance'
     | '/de/drone-fleet-management'
     | '/de/drone-safety-management-system'
@@ -2135,7 +2285,9 @@ export interface FileRouteTypes {
     | '/de/sora-risk-assessment'
     | '/de/statistikk'
     | '/en/about'
+    | '/en/avidock'
     | '/en/aviops'
+    | '/en/avipilot'
     | '/en/compliance'
     | '/en/drone-fleet-management'
     | '/en/drone-safety-management-system'
@@ -2156,7 +2308,9 @@ export interface FileRouteTypes {
     | '/en/sora-risk-assessment'
     | '/en/statistikk'
     | '/fi/about'
+    | '/fi/avidock'
     | '/fi/aviops'
+    | '/fi/avipilot'
     | '/fi/compliance'
     | '/fi/drone-fleet-management'
     | '/fi/drone-safety-management-system'
@@ -2177,7 +2331,9 @@ export interface FileRouteTypes {
     | '/fi/sora-risk-assessment'
     | '/fi/statistikk'
     | '/nl/about'
+    | '/nl/avidock'
     | '/nl/aviops'
+    | '/nl/avipilot'
     | '/nl/compliance'
     | '/nl/drone-fleet-management'
     | '/nl/drone-safety-management-system'
@@ -2198,7 +2354,9 @@ export interface FileRouteTypes {
     | '/nl/sora-risk-assessment'
     | '/nl/statistikk'
     | '/pl/about'
+    | '/pl/avidock'
     | '/pl/aviops'
+    | '/pl/avipilot'
     | '/pl/compliance'
     | '/pl/drone-fleet-management'
     | '/pl/drone-safety-management-system'
@@ -2220,7 +2378,9 @@ export interface FileRouteTypes {
     | '/pl/statistikk'
     | '/product/$handle'
     | '/sv/about'
+    | '/sv/avidock'
     | '/sv/aviops'
+    | '/sv/avipilot'
     | '/sv/compliance'
     | '/sv/drone-fleet-management'
     | '/sv/drone-safety-management-system'
@@ -2301,7 +2461,9 @@ export interface FileRouteTypes {
   fileRoutesByTo: FileRoutesByTo
   to:
     | '/'
+    | '/avidock'
     | '/aviops'
+    | '/avipilot'
     | '/compliance'
     | '/galleri'
     | '/integrasjoner'
@@ -2322,7 +2484,9 @@ export interface FileRouteTypes {
     | '/butikk/checkout'
     | '/butikk/takk'
     | '/da/about'
+    | '/da/avidock'
     | '/da/aviops'
+    | '/da/avipilot'
     | '/da/compliance'
     | '/da/drone-fleet-management'
     | '/da/drone-safety-management-system'
@@ -2343,7 +2507,9 @@ export interface FileRouteTypes {
     | '/da/sora-risk-assessment'
     | '/da/statistikk'
     | '/de/about'
+    | '/de/avidock'
     | '/de/aviops'
+    | '/de/avipilot'
     | '/de/compliance'
     | '/de/drone-fleet-management'
     | '/de/drone-safety-management-system'
@@ -2364,7 +2530,9 @@ export interface FileRouteTypes {
     | '/de/sora-risk-assessment'
     | '/de/statistikk'
     | '/en/about'
+    | '/en/avidock'
     | '/en/aviops'
+    | '/en/avipilot'
     | '/en/compliance'
     | '/en/drone-fleet-management'
     | '/en/drone-safety-management-system'
@@ -2385,7 +2553,9 @@ export interface FileRouteTypes {
     | '/en/sora-risk-assessment'
     | '/en/statistikk'
     | '/fi/about'
+    | '/fi/avidock'
     | '/fi/aviops'
+    | '/fi/avipilot'
     | '/fi/compliance'
     | '/fi/drone-fleet-management'
     | '/fi/drone-safety-management-system'
@@ -2406,7 +2576,9 @@ export interface FileRouteTypes {
     | '/fi/sora-risk-assessment'
     | '/fi/statistikk'
     | '/nl/about'
+    | '/nl/avidock'
     | '/nl/aviops'
+    | '/nl/avipilot'
     | '/nl/compliance'
     | '/nl/drone-fleet-management'
     | '/nl/drone-safety-management-system'
@@ -2427,7 +2599,9 @@ export interface FileRouteTypes {
     | '/nl/sora-risk-assessment'
     | '/nl/statistikk'
     | '/pl/about'
+    | '/pl/avidock'
     | '/pl/aviops'
+    | '/pl/avipilot'
     | '/pl/compliance'
     | '/pl/drone-fleet-management'
     | '/pl/drone-safety-management-system'
@@ -2449,7 +2623,9 @@ export interface FileRouteTypes {
     | '/pl/statistikk'
     | '/product/$handle'
     | '/sv/about'
+    | '/sv/avidock'
     | '/sv/aviops'
+    | '/sv/avipilot'
     | '/sv/compliance'
     | '/sv/drone-fleet-management'
     | '/sv/drone-safety-management-system'
@@ -2530,7 +2706,9 @@ export interface FileRouteTypes {
   id:
     | '__root__'
     | '/'
+    | '/avidock'
     | '/aviops'
+    | '/avipilot'
     | '/compliance'
     | '/galleri'
     | '/integrasjoner'
@@ -2551,7 +2729,9 @@ export interface FileRouteTypes {
     | '/butikk/checkout'
     | '/butikk/takk'
     | '/da/about'
+    | '/da/avidock'
     | '/da/aviops'
+    | '/da/avipilot'
     | '/da/compliance'
     | '/da/drone-fleet-management'
     | '/da/drone-safety-management-system'
@@ -2572,7 +2752,9 @@ export interface FileRouteTypes {
     | '/da/sora-risk-assessment'
     | '/da/statistikk'
     | '/de/about'
+    | '/de/avidock'
     | '/de/aviops'
+    | '/de/avipilot'
     | '/de/compliance'
     | '/de/drone-fleet-management'
     | '/de/drone-safety-management-system'
@@ -2593,7 +2775,9 @@ export interface FileRouteTypes {
     | '/de/sora-risk-assessment'
     | '/de/statistikk'
     | '/en/about'
+    | '/en/avidock'
     | '/en/aviops'
+    | '/en/avipilot'
     | '/en/compliance'
     | '/en/drone-fleet-management'
     | '/en/drone-safety-management-system'
@@ -2614,7 +2798,9 @@ export interface FileRouteTypes {
     | '/en/sora-risk-assessment'
     | '/en/statistikk'
     | '/fi/about'
+    | '/fi/avidock'
     | '/fi/aviops'
+    | '/fi/avipilot'
     | '/fi/compliance'
     | '/fi/drone-fleet-management'
     | '/fi/drone-safety-management-system'
@@ -2635,7 +2821,9 @@ export interface FileRouteTypes {
     | '/fi/sora-risk-assessment'
     | '/fi/statistikk'
     | '/nl/about'
+    | '/nl/avidock'
     | '/nl/aviops'
+    | '/nl/avipilot'
     | '/nl/compliance'
     | '/nl/drone-fleet-management'
     | '/nl/drone-safety-management-system'
@@ -2656,7 +2844,9 @@ export interface FileRouteTypes {
     | '/nl/sora-risk-assessment'
     | '/nl/statistikk'
     | '/pl/about'
+    | '/pl/avidock'
     | '/pl/aviops'
+    | '/pl/avipilot'
     | '/pl/compliance'
     | '/pl/drone-fleet-management'
     | '/pl/drone-safety-management-system'
@@ -2678,7 +2868,9 @@ export interface FileRouteTypes {
     | '/pl/statistikk'
     | '/product/$handle'
     | '/sv/about'
+    | '/sv/avidock'
     | '/sv/aviops'
+    | '/sv/avipilot'
     | '/sv/compliance'
     | '/sv/drone-fleet-management'
     | '/sv/drone-safety-management-system'
@@ -2760,7 +2952,9 @@ export interface FileRouteTypes {
 }
 export interface RootRouteChildren {
   IndexRoute: typeof IndexRoute
+  AvidockRoute: typeof AvidockRoute
   AviopsRoute: typeof AviopsRoute
+  AvipilotRoute: typeof AvipilotRoute
   ComplianceRoute: typeof ComplianceRoute
   GalleriRoute: typeof GalleriRoute
   IntegrasjonerRoute: typeof IntegrasjonerRoute
@@ -2781,7 +2975,9 @@ export interface RootRouteChildren {
   ButikkCheckoutRoute: typeof ButikkCheckoutRoute
   ButikkTakkRoute: typeof ButikkTakkRoute
   DaAboutRoute: typeof DaAboutRoute
+  DaAvidockRoute: typeof DaAvidockRoute
   DaAviopsRoute: typeof DaAviopsRoute
+  DaAvipilotRoute: typeof DaAvipilotRoute
   DaComplianceRoute: typeof DaComplianceRoute
   DaDroneFleetManagementRoute: typeof DaDroneFleetManagementRoute
   DaDroneSafetyManagementSystemRoute: typeof DaDroneSafetyManagementSystemRoute
@@ -2802,7 +2998,9 @@ export interface RootRouteChildren {
   DaSoraRiskAssessmentRoute: typeof DaSoraRiskAssessmentRoute
   DaStatistikkRoute: typeof DaStatistikkRoute
   DeAboutRoute: typeof DeAboutRoute
+  DeAvidockRoute: typeof DeAvidockRoute
   DeAviopsRoute: typeof DeAviopsRoute
+  DeAvipilotRoute: typeof DeAvipilotRoute
   DeComplianceRoute: typeof DeComplianceRoute
   DeDroneFleetManagementRoute: typeof DeDroneFleetManagementRoute
   DeDroneSafetyManagementSystemRoute: typeof DeDroneSafetyManagementSystemRoute
@@ -2823,7 +3021,9 @@ export interface RootRouteChildren {
   DeSoraRiskAssessmentRoute: typeof DeSoraRiskAssessmentRoute
   DeStatistikkRoute: typeof DeStatistikkRoute
   EnAboutRoute: typeof EnAboutRoute
+  EnAvidockRoute: typeof EnAvidockRoute
   EnAviopsRoute: typeof EnAviopsRoute
+  EnAvipilotRoute: typeof EnAvipilotRoute
   EnComplianceRoute: typeof EnComplianceRoute
   EnDroneFleetManagementRoute: typeof EnDroneFleetManagementRoute
   EnDroneSafetyManagementSystemRoute: typeof EnDroneSafetyManagementSystemRoute
@@ -2844,7 +3044,9 @@ export interface RootRouteChildren {
   EnSoraRiskAssessmentRoute: typeof EnSoraRiskAssessmentRoute
   EnStatistikkRoute: typeof EnStatistikkRoute
   FiAboutRoute: typeof FiAboutRoute
+  FiAvidockRoute: typeof FiAvidockRoute
   FiAviopsRoute: typeof FiAviopsRoute
+  FiAvipilotRoute: typeof FiAvipilotRoute
   FiComplianceRoute: typeof FiComplianceRoute
   FiDroneFleetManagementRoute: typeof FiDroneFleetManagementRoute
   FiDroneSafetyManagementSystemRoute: typeof FiDroneSafetyManagementSystemRoute
@@ -2865,7 +3067,9 @@ export interface RootRouteChildren {
   FiSoraRiskAssessmentRoute: typeof FiSoraRiskAssessmentRoute
   FiStatistikkRoute: typeof FiStatistikkRoute
   NlAboutRoute: typeof NlAboutRoute
+  NlAvidockRoute: typeof NlAvidockRoute
   NlAviopsRoute: typeof NlAviopsRoute
+  NlAvipilotRoute: typeof NlAvipilotRoute
   NlComplianceRoute: typeof NlComplianceRoute
   NlDroneFleetManagementRoute: typeof NlDroneFleetManagementRoute
   NlDroneSafetyManagementSystemRoute: typeof NlDroneSafetyManagementSystemRoute
@@ -2886,7 +3090,9 @@ export interface RootRouteChildren {
   NlSoraRiskAssessmentRoute: typeof NlSoraRiskAssessmentRoute
   NlStatistikkRoute: typeof NlStatistikkRoute
   PlAboutRoute: typeof PlAboutRoute
+  PlAvidockRoute: typeof PlAvidockRoute
   PlAviopsRoute: typeof PlAviopsRoute
+  PlAvipilotRoute: typeof PlAvipilotRoute
   PlComplianceRoute: typeof PlComplianceRoute
   PlDroneFleetManagementRoute: typeof PlDroneFleetManagementRoute
   PlDroneSafetyManagementSystemRoute: typeof PlDroneSafetyManagementSystemRoute
@@ -2908,7 +3114,9 @@ export interface RootRouteChildren {
   PlStatistikkRoute: typeof PlStatistikkRoute
   ProductHandleRoute: typeof ProductHandleRoute
   SvAboutRoute: typeof SvAboutRoute
+  SvAvidockRoute: typeof SvAvidockRoute
   SvAviopsRoute: typeof SvAviopsRoute
+  SvAvipilotRoute: typeof SvAvipilotRoute
   SvComplianceRoute: typeof SvComplianceRoute
   SvDroneFleetManagementRoute: typeof SvDroneFleetManagementRoute
   SvDroneSafetyManagementSystemRoute: typeof SvDroneSafetyManagementSystemRoute
@@ -2997,11 +3205,25 @@ declare module '@tanstack/react-router' {
       preLoaderRoute: typeof IndexRouteImport
       parentRoute: typeof rootRouteImport
     }
+    '/avidock': {
+      id: '/avidock'
+      path: '/avidock'
+      fullPath: '/avidock'
+      preLoaderRoute: typeof AvidockRouteImport
+      parentRoute: typeof rootRouteImport
+    }
     '/aviops': {
       id: '/aviops'
       path: '/aviops'
       fullPath: '/aviops'
       preLoaderRoute: typeof AviopsRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/avipilot': {
+      id: '/avipilot'
+      path: '/avipilot'
+      fullPath: '/avipilot'
+      preLoaderRoute: typeof AvipilotRouteImport
       parentRoute: typeof rootRouteImport
     }
     '/compliance': {
@@ -3165,11 +3387,25 @@ declare module '@tanstack/react-router' {
       preLoaderRoute: typeof DaAboutRouteImport
       parentRoute: typeof rootRouteImport
     }
+    '/da/avidock': {
+      id: '/da/avidock'
+      path: '/da/avidock'
+      fullPath: '/da/avidock'
+      preLoaderRoute: typeof DaAvidockRouteImport
+      parentRoute: typeof rootRouteImport
+    }
     '/da/aviops': {
       id: '/da/aviops'
       path: '/da/aviops'
       fullPath: '/da/aviops'
       preLoaderRoute: typeof DaAviopsRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/da/avipilot': {
+      id: '/da/avipilot'
+      path: '/da/avipilot'
+      fullPath: '/da/avipilot'
+      preLoaderRoute: typeof DaAvipilotRouteImport
       parentRoute: typeof rootRouteImport
     }
     '/da/compliance': {
@@ -3319,11 +3555,25 @@ declare module '@tanstack/react-router' {
       preLoaderRoute: typeof DeAboutRouteImport
       parentRoute: typeof rootRouteImport
     }
+    '/de/avidock': {
+      id: '/de/avidock'
+      path: '/de/avidock'
+      fullPath: '/de/avidock'
+      preLoaderRoute: typeof DeAvidockRouteImport
+      parentRoute: typeof rootRouteImport
+    }
     '/de/aviops': {
       id: '/de/aviops'
       path: '/de/aviops'
       fullPath: '/de/aviops'
       preLoaderRoute: typeof DeAviopsRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/de/avipilot': {
+      id: '/de/avipilot'
+      path: '/de/avipilot'
+      fullPath: '/de/avipilot'
+      preLoaderRoute: typeof DeAvipilotRouteImport
       parentRoute: typeof rootRouteImport
     }
     '/de/compliance': {
@@ -3473,11 +3723,25 @@ declare module '@tanstack/react-router' {
       preLoaderRoute: typeof EnAboutRouteImport
       parentRoute: typeof rootRouteImport
     }
+    '/en/avidock': {
+      id: '/en/avidock'
+      path: '/en/avidock'
+      fullPath: '/en/avidock'
+      preLoaderRoute: typeof EnAvidockRouteImport
+      parentRoute: typeof rootRouteImport
+    }
     '/en/aviops': {
       id: '/en/aviops'
       path: '/en/aviops'
       fullPath: '/en/aviops'
       preLoaderRoute: typeof EnAviopsRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/en/avipilot': {
+      id: '/en/avipilot'
+      path: '/en/avipilot'
+      fullPath: '/en/avipilot'
+      preLoaderRoute: typeof EnAvipilotRouteImport
       parentRoute: typeof rootRouteImport
     }
     '/en/compliance': {
@@ -3627,11 +3891,25 @@ declare module '@tanstack/react-router' {
       preLoaderRoute: typeof FiAboutRouteImport
       parentRoute: typeof rootRouteImport
     }
+    '/fi/avidock': {
+      id: '/fi/avidock'
+      path: '/fi/avidock'
+      fullPath: '/fi/avidock'
+      preLoaderRoute: typeof FiAvidockRouteImport
+      parentRoute: typeof rootRouteImport
+    }
     '/fi/aviops': {
       id: '/fi/aviops'
       path: '/fi/aviops'
       fullPath: '/fi/aviops'
       preLoaderRoute: typeof FiAviopsRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/fi/avipilot': {
+      id: '/fi/avipilot'
+      path: '/fi/avipilot'
+      fullPath: '/fi/avipilot'
+      preLoaderRoute: typeof FiAvipilotRouteImport
       parentRoute: typeof rootRouteImport
     }
     '/fi/compliance': {
@@ -3781,11 +4059,25 @@ declare module '@tanstack/react-router' {
       preLoaderRoute: typeof NlAboutRouteImport
       parentRoute: typeof rootRouteImport
     }
+    '/nl/avidock': {
+      id: '/nl/avidock'
+      path: '/nl/avidock'
+      fullPath: '/nl/avidock'
+      preLoaderRoute: typeof NlAvidockRouteImport
+      parentRoute: typeof rootRouteImport
+    }
     '/nl/aviops': {
       id: '/nl/aviops'
       path: '/nl/aviops'
       fullPath: '/nl/aviops'
       preLoaderRoute: typeof NlAviopsRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/nl/avipilot': {
+      id: '/nl/avipilot'
+      path: '/nl/avipilot'
+      fullPath: '/nl/avipilot'
+      preLoaderRoute: typeof NlAvipilotRouteImport
       parentRoute: typeof rootRouteImport
     }
     '/nl/compliance': {
@@ -3935,11 +4227,25 @@ declare module '@tanstack/react-router' {
       preLoaderRoute: typeof PlAboutRouteImport
       parentRoute: typeof rootRouteImport
     }
+    '/pl/avidock': {
+      id: '/pl/avidock'
+      path: '/pl/avidock'
+      fullPath: '/pl/avidock'
+      preLoaderRoute: typeof PlAvidockRouteImport
+      parentRoute: typeof rootRouteImport
+    }
     '/pl/aviops': {
       id: '/pl/aviops'
       path: '/pl/aviops'
       fullPath: '/pl/aviops'
       preLoaderRoute: typeof PlAviopsRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/pl/avipilot': {
+      id: '/pl/avipilot'
+      path: '/pl/avipilot'
+      fullPath: '/pl/avipilot'
+      preLoaderRoute: typeof PlAvipilotRouteImport
       parentRoute: typeof rootRouteImport
     }
     '/pl/compliance': {
@@ -4096,11 +4402,25 @@ declare module '@tanstack/react-router' {
       preLoaderRoute: typeof SvAboutRouteImport
       parentRoute: typeof rootRouteImport
     }
+    '/sv/avidock': {
+      id: '/sv/avidock'
+      path: '/sv/avidock'
+      fullPath: '/sv/avidock'
+      preLoaderRoute: typeof SvAvidockRouteImport
+      parentRoute: typeof rootRouteImport
+    }
     '/sv/aviops': {
       id: '/sv/aviops'
       path: '/sv/aviops'
       fullPath: '/sv/aviops'
       preLoaderRoute: typeof SvAviopsRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/sv/avipilot': {
+      id: '/sv/avipilot'
+      path: '/sv/avipilot'
+      fullPath: '/sv/avipilot'
+      preLoaderRoute: typeof SvAvipilotRouteImport
       parentRoute: typeof rootRouteImport
     }
     '/sv/compliance': {
@@ -4584,7 +4904,9 @@ declare module '@tanstack/react-router' {
 
 const rootRouteChildren: RootRouteChildren = {
   IndexRoute: IndexRoute,
+  AvidockRoute: AvidockRoute,
   AviopsRoute: AviopsRoute,
+  AvipilotRoute: AvipilotRoute,
   ComplianceRoute: ComplianceRoute,
   GalleriRoute: GalleriRoute,
   IntegrasjonerRoute: IntegrasjonerRoute,
@@ -4605,7 +4927,9 @@ const rootRouteChildren: RootRouteChildren = {
   ButikkCheckoutRoute: ButikkCheckoutRoute,
   ButikkTakkRoute: ButikkTakkRoute,
   DaAboutRoute: DaAboutRoute,
+  DaAvidockRoute: DaAvidockRoute,
   DaAviopsRoute: DaAviopsRoute,
+  DaAvipilotRoute: DaAvipilotRoute,
   DaComplianceRoute: DaComplianceRoute,
   DaDroneFleetManagementRoute: DaDroneFleetManagementRoute,
   DaDroneSafetyManagementSystemRoute: DaDroneSafetyManagementSystemRoute,
@@ -4626,7 +4950,9 @@ const rootRouteChildren: RootRouteChildren = {
   DaSoraRiskAssessmentRoute: DaSoraRiskAssessmentRoute,
   DaStatistikkRoute: DaStatistikkRoute,
   DeAboutRoute: DeAboutRoute,
+  DeAvidockRoute: DeAvidockRoute,
   DeAviopsRoute: DeAviopsRoute,
+  DeAvipilotRoute: DeAvipilotRoute,
   DeComplianceRoute: DeComplianceRoute,
   DeDroneFleetManagementRoute: DeDroneFleetManagementRoute,
   DeDroneSafetyManagementSystemRoute: DeDroneSafetyManagementSystemRoute,
@@ -4647,7 +4973,9 @@ const rootRouteChildren: RootRouteChildren = {
   DeSoraRiskAssessmentRoute: DeSoraRiskAssessmentRoute,
   DeStatistikkRoute: DeStatistikkRoute,
   EnAboutRoute: EnAboutRoute,
+  EnAvidockRoute: EnAvidockRoute,
   EnAviopsRoute: EnAviopsRoute,
+  EnAvipilotRoute: EnAvipilotRoute,
   EnComplianceRoute: EnComplianceRoute,
   EnDroneFleetManagementRoute: EnDroneFleetManagementRoute,
   EnDroneSafetyManagementSystemRoute: EnDroneSafetyManagementSystemRoute,
@@ -4668,7 +4996,9 @@ const rootRouteChildren: RootRouteChildren = {
   EnSoraRiskAssessmentRoute: EnSoraRiskAssessmentRoute,
   EnStatistikkRoute: EnStatistikkRoute,
   FiAboutRoute: FiAboutRoute,
+  FiAvidockRoute: FiAvidockRoute,
   FiAviopsRoute: FiAviopsRoute,
+  FiAvipilotRoute: FiAvipilotRoute,
   FiComplianceRoute: FiComplianceRoute,
   FiDroneFleetManagementRoute: FiDroneFleetManagementRoute,
   FiDroneSafetyManagementSystemRoute: FiDroneSafetyManagementSystemRoute,
@@ -4689,7 +5019,9 @@ const rootRouteChildren: RootRouteChildren = {
   FiSoraRiskAssessmentRoute: FiSoraRiskAssessmentRoute,
   FiStatistikkRoute: FiStatistikkRoute,
   NlAboutRoute: NlAboutRoute,
+  NlAvidockRoute: NlAvidockRoute,
   NlAviopsRoute: NlAviopsRoute,
+  NlAvipilotRoute: NlAvipilotRoute,
   NlComplianceRoute: NlComplianceRoute,
   NlDroneFleetManagementRoute: NlDroneFleetManagementRoute,
   NlDroneSafetyManagementSystemRoute: NlDroneSafetyManagementSystemRoute,
@@ -4710,7 +5042,9 @@ const rootRouteChildren: RootRouteChildren = {
   NlSoraRiskAssessmentRoute: NlSoraRiskAssessmentRoute,
   NlStatistikkRoute: NlStatistikkRoute,
   PlAboutRoute: PlAboutRoute,
+  PlAvidockRoute: PlAvidockRoute,
   PlAviopsRoute: PlAviopsRoute,
+  PlAvipilotRoute: PlAvipilotRoute,
   PlComplianceRoute: PlComplianceRoute,
   PlDroneFleetManagementRoute: PlDroneFleetManagementRoute,
   PlDroneSafetyManagementSystemRoute: PlDroneSafetyManagementSystemRoute,
@@ -4732,7 +5066,9 @@ const rootRouteChildren: RootRouteChildren = {
   PlStatistikkRoute: PlStatistikkRoute,
   ProductHandleRoute: ProductHandleRoute,
   SvAboutRoute: SvAboutRoute,
+  SvAvidockRoute: SvAvidockRoute,
   SvAviopsRoute: SvAviopsRoute,
+  SvAvipilotRoute: SvAvipilotRoute,
   SvComplianceRoute: SvComplianceRoute,
   SvDroneFleetManagementRoute: SvDroneFleetManagementRoute,
   SvDroneSafetyManagementSystemRoute: SvDroneSafetyManagementSystemRoute,
