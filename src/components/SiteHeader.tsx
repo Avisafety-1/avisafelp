@@ -208,7 +208,7 @@ const SiteHeader = () => {
 
             {/* Desktop nav */}
             <nav className="hidden min-[1800px]:flex items-center gap-1.5 2xl:gap-2">
-              <HoverDropdown label={t("nav.sms")} items={smsItems} scrolled={scrolled} />
+              <HoverDropdown label="AviSafe" items={smsItems} scrolled={scrolled} />
 
               <button onClick={() => goTo(opsDashboardPath)} className={`${navButtonBase} ${navButtonTheme}`}>
                 {t("nav.opsDashboard")}
@@ -293,7 +293,7 @@ const SiteHeader = () => {
                     <Accordion type="multiple" className="w-full">
                       <AccordionItem value="sms" className="border-white/10">
                         <AccordionTrigger className="px-3 py-3 text-base font-medium uppercase tracking-wide hover:bg-white/10 rounded-md hover:no-underline">
-                          {t("nav.sms")}
+                          AviSafe
                         </AccordionTrigger>
                         <AccordionContent className="pb-1">
                           <div className="flex flex-col">
@@ -309,6 +309,20 @@ const SiteHeader = () => {
                           </div>
                         </AccordionContent>
                       </AccordionItem>
+                      <Button
+                        variant="ghost"
+                        onClick={() => goTo("/avipilot")}
+                        className="w-full justify-start px-3 py-3 h-auto text-base font-medium uppercase tracking-wide"
+                      >
+                        AviPilot
+                      </Button>
+                      <Button
+                        variant="ghost"
+                        onClick={() => goTo("/avidock")}
+                        className="w-full justify-start px-3 py-3 h-auto text-base font-medium uppercase tracking-wide"
+                      >
+                        AviDock
+                      </Button>
                       <AccordionItem value="articles" className="border-white/10">
                         <AccordionTrigger className="px-3 py-3 text-base font-medium uppercase tracking-wide hover:bg-white/10 rounded-md hover:no-underline">
                           {t("nav.articlesMedia")}

@@ -1,5 +1,9 @@
 # Roadmap – AI/SEO-lesbarhet
 
+## Produktmeny
+- [x] Endre SMS til AviSafe og legg AviPilot og AviDock rett under i hamburgermenyen.
+- [x] Opprett og kontroller sider med «Under utvikling» på alle språk.
+
 ## Språkutvidelse
 - [x] Oversett alle nettsider til nederlandsk, tysk, dansk, svensk og finsk. Opplastede PDF-er og tekst inne i bilder/video beholdes som originaldokumenter.
 - [x] Oppdater språkvelger, språklenker og søkemetadata.
