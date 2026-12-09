@@ -323,24 +323,7 @@ const SiteHeader = () => {
                       >
                         AviDock
                       </Button>
-                      <AccordionItem value="articles" className="border-white/10">
-                        <AccordionTrigger className="px-3 py-3 text-base font-medium uppercase tracking-wide hover:bg-white/10 rounded-md hover:no-underline">
-                          {t("nav.articlesMedia")}
-                        </AccordionTrigger>
-                        <AccordionContent className="pb-1">
-                          <div className="flex flex-col">
-                            {articlesItems.map((it, idx) => (
-                              <button
-                                key={idx}
-                                onClick={it.action}
-                                className="text-left px-6 py-2.5 text-sm hover:bg-white/10 rounded-md text-white/85"
-                              >
-                                {it.label}
-                              </button>
-                            ))}
-                          </div>
-                        </AccordionContent>
-                      </AccordionItem>
+
                     </Accordion>
 
                     <button
@@ -373,6 +356,27 @@ const SiteHeader = () => {
                     >
                       {t("nav.shop")}
                     </button>
+
+                    <Accordion type="multiple" className="w-full">
+                      <AccordionItem value="articles" className="border-white/10">
+                        <AccordionTrigger className="px-3 py-3 text-base font-medium uppercase tracking-wide hover:bg-white/10 rounded-md hover:no-underline">
+                          {t("nav.articlesMedia")}
+                        </AccordionTrigger>
+                        <AccordionContent className="pb-1">
+                          <div className="flex flex-col">
+                            {articlesItems.map((it, idx) => (
+                              <button
+                                key={idx}
+                                onClick={it.action}
+                                className="text-left px-6 py-2.5 text-sm hover:bg-white/10 rounded-md text-white/85"
+                              >
+                                {it.label}
+                              </button>
+                            ))}
+                          </div>
+                        </AccordionContent>
+                      </AccordionItem>
+                    </Accordion>
 
                     <Link
                       to={securityPath}
