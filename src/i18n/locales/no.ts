@@ -56,6 +56,14 @@ const no = {
     title: "Møt teamet i AviSafe",
     subtitle: "Erfarne eksperter dedikert til å gjøre luftfarten tryggere",
     cta: "Er du klar for mer effektiv drift og sikkerhetsstyring?",
+    torErik: {
+      title: "Dronepilot",
+      cv: [
+        "15 års erfaring med ubemannet luftfart",
+        "Erfaring med planlegging av øving og trening i Luftforsvaret",
+        "A1/A2/A3/STS/SORA/BVLOS-kompetanse",
+      ],
+    },
     rikard: {
       title: "Medgründer – Chief Commercial Officer (CCO)",
       cv: [

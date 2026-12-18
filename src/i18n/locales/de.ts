@@ -58,6 +58,14 @@ const en: Translations = {
     title: "Lernen Sie das AviSafe-Team kennen",
     subtitle: "Erfahrene Experten, die sich dafür einsetzen, die Luftfahrt sicherer zu machen",
     cta: "Sind Sie bereit für einen effizienteren Betrieb und ein effizienteres Sicherheitsmanagement?",
+    torErik: {
+      title: "Drohnenpilot",
+      cv: [
+        "15 Jahre Erfahrung in der unbemannten Luftfahrt",
+        "Erfahrung in der Planung von Übungen und Ausbildung bei der norwegischen Luftwaffe",
+        "Kompetenz in A1/A2/A3/STS/SORA/BVLOS",
+      ],
+    },
     rikard: {
       title: "Mitbegründer – Chief Commercial Officer (CCO)",
       cv: [

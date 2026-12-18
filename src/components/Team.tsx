@@ -2,6 +2,7 @@ import { useTranslation } from "react-i18next";
 import { Card } from "@/components/ui/card";
 import teamMember1 from "@/assets/team-member-1.jpg.asset.json";
 import teamMember2 from "@/assets/team-member-2.jpg.asset.json";
+import torErik from "@/assets/tor-erik-brunsvik.jpg.asset.json";
 
 const Team = () => {
   const { t } = useTranslation();
@@ -18,6 +19,12 @@ const Team = () => {
       image: teamMember2.url,
       cv: t("team.gard.cv", { returnObjects: true }) as string[],
     },
+    {
+      name: "Tor Erik Brunsvik",
+      title: t("team.torErik.title"),
+      image: torErik.url,
+      cv: t("team.torErik.cv", { returnObjects: true }) as string[],
+    },
   ];
 
   return (
@@ -28,11 +35,11 @@ const Team = () => {
           <p className="text-2xl md:text-3xl text-muted-foreground">{t("team.subtitle")}</p>
         </div>
 
-        <div className="grid grid-cols-1 md:grid-cols-2 gap-12 max-w-6xl mx-auto">
+        <div className="grid grid-cols-1 md:grid-cols-4 gap-12 max-w-6xl mx-auto">
           {members.map((member, index) => (
             <Card
               key={index}
-              className="p-12 hover:shadow-card-custom transition-all duration-300 hover:-translate-y-1 bg-card border-border animate-fade-in"
+              className={`p-12 md:col-span-2 ${index === 2 ? "md:col-start-2" : ""} hover:shadow-card-custom transition-all duration-300 hover:-translate-y-1 bg-card border-border animate-fade-in`}
               style={{ animationDelay: `${index * 0.1}s` }}
             >
               <div className="flex flex-col items-center text-center mb-10">

@@ -58,6 +58,14 @@ const en: Translations = {
     title: "Tapaa AviSafe-tiimi",
     subtitle: "Kokeneet asiantuntijat tekevät ilmailusta turvallisempaa",
     cta: "Oletko valmis tehokkaampaan toimintaan ja turvallisuusjohtamiseen?",
+    torErik: {
+      title: "Dronepilotti",
+      cv: [
+        "15 vuoden kokemus miehittämättömästä ilmailusta",
+        "Kokemusta harjoitusten ja koulutuksen suunnittelusta Norjan ilmavoimissa",
+        "A1/A2/A3/STS/SORA/BVLOS-osaaminen",
+      ],
+    },
     rikard: {
       title: "Perustaja - Chief Commercial Officer (CCO)",
       cv: [

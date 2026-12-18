@@ -58,6 +58,14 @@ const en: Translations = {
     title: "Maak kennis met het AviSafe-team",
     subtitle: "Ervaren experts die zich inzetten om de luchtvaart veiliger te maken",
     cta: "Klaar voor een efficiëntere bedrijfsvoering en veiligheidsbeheer?",
+    torErik: {
+      title: "Dronepiloot",
+      cv: [
+        "15 jaar ervaring in onbemande luchtvaart",
+        "Ervaring met het plannen van oefeningen en trainingen bij de Noorse luchtmacht",
+        "Expertise in A1/A2/A3/STS/SORA/BVLOS",
+      ],
+    },
     rikard: {
       title: "Mede-oprichter – Chief Commercial Officer (CCO)",
       cv: [

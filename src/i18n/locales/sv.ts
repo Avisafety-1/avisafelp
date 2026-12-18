@@ -58,6 +58,14 @@ const en: Translations = {
     title: "Möt AviSafe-teamet",
     subtitle: "Erfarna experter dedikerade till att göra flyget säkrare",
     cta: "Redo för effektivare drift och säkerhetshantering?",
+    torErik: {
+      title: "Drönarpilot",
+      cv: [
+        "15 års erfarenhet av obemannad luftfart",
+        "Erfarenhet av att planera övningar och träning inom det norska flygvapnet",
+        "Kompetens inom A1/A2/A3/STS/SORA/BVLOS",
+      ],
+    },
     rikard: {
       title: "Medgrundare – Chief Commercial Officer (CCO)",
       cv: [
