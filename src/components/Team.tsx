@@ -2,7 +2,7 @@ import { useTranslation } from "react-i18next";
 import { Card } from "@/components/ui/card";
 import teamMember1 from "@/assets/team-member-1.jpg.asset.json";
 import teamMember2 from "@/assets/team-member-2.jpg.asset.json";
-import torErik from "@/assets/tor-erik-brunsvik.jpg.asset.json";
+import torErik from "@/assets/tor-erik-brunsvik-wood.jpg.asset.json";
 
 const Team = () => {
   const { t } = useTranslation();
