@@ -60,7 +60,7 @@ const pl: Translations = {
       title: "Pilot drona",
       cv: [
         "15 lat doświadczenia w lotnictwie bezzałogowym",
-        "Doświadczenie w planowaniu ćwiczeń i szkoleń w Norweskich Siłach Powietrznych",
+        "Wieloletnie doświadczenie w szkoleniach i planowaniu ćwiczeń",
         "Kompetencje w zakresie A1/A2/A3/STS/SORA/BVLOS",
       ],
     },

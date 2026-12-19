@@ -60,7 +60,7 @@ const no = {
       title: "Dronepilot",
       cv: [
         "15 års erfaring med ubemannet luftfart",
-        "Erfaring med planlegging av øving og trening i Luftforsvaret",
+        "Lang erfaring fra trening og øvingsplanlegging",
         "A1/A2/A3/STS/SORA/BVLOS-kompetanse",
       ],
     },

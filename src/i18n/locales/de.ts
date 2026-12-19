@@ -62,7 +62,7 @@ const en: Translations = {
       title: "Drohnenpilot",
       cv: [
         "15 Jahre Erfahrung in der unbemannten Luftfahrt",
-        "Erfahrung in der Planung von Übungen und Ausbildung bei der norwegischen Luftwaffe",
+        "Langjährige Erfahrung in Training und Übungsplanung",
         "Kompetenz in A1/A2/A3/STS/SORA/BVLOS",
       ],
     },

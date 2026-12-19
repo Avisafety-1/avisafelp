@@ -62,7 +62,7 @@ const en: Translations = {
       title: "Drönarpilot",
       cv: [
         "15 års erfarenhet av obemannad luftfart",
-        "Erfarenhet av att planera övningar och träning inom det norska flygvapnet",
+        "Lång erfarenhet av träning och övningsplanering",
         "Kompetens inom A1/A2/A3/STS/SORA/BVLOS",
       ],
     },
