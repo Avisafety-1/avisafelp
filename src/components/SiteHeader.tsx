@@ -210,6 +210,14 @@ const SiteHeader = () => {
             <nav className="hidden min-[1800px]:flex items-center gap-1.5 2xl:gap-2">
               <HoverDropdown label="AviSafe" items={smsItems} scrolled={scrolled} />
 
+              <button onClick={() => goTo("/avipilot")} className={`${navButtonBase} ${navButtonTheme}`}>
+                AviPilot
+              </button>
+
+              <button onClick={() => goTo("/avidock")} className={`${navButtonBase} ${navButtonTheme}`}>
+                AviDock
+              </button>
+
               <button onClick={() => goTo(opsDashboardPath)} className={`${navButtonBase} ${navButtonTheme}`}>
                 {t("nav.opsDashboard")}
               </button>
