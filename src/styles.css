@@ -155,6 +155,21 @@
   --sidebar-ring: 217.2 91.2% 59.8%;
 }
 
+.avipilot-theme {
+  --background: 210 45% 8%;
+  --foreground: 210 40% 98%;
+  --card: 210 38% 12%;
+  --card-foreground: 210 40% 98%;
+  --muted: 210 30% 18%;
+  --muted-foreground: 210 20% 76%;
+  --border: 210 25% 24%;
+  --primary: 219 76% 30%;
+  --primary-foreground: 0 0% 100%;
+  --accent: 199 94% 74%;
+  --card-shadow: 0 16px 48px -20px hsl(210 60% 3% / 0.6);
+  background-image: radial-gradient(ellipse at 80% 10%, hsl(var(--accent) / 0.07), transparent 45%);
+}
+
 @layer base {
   * {
     border-color: var(--color-border);

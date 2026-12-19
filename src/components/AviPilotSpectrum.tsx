@@ -20,7 +20,7 @@ export default function AviPilotSpectrum({ labels, heading, pauseLabel, playLabe
     return `M 430 ${y} C 540 ${y} ${entryX - 110} ${entryY} ${entryX} ${entryY} L 812 350`;
   };
   return (
-    <figure ref={ref} className="relative overflow-hidden rounded-3xl border border-border bg-foreground px-5 pb-6 pt-8 text-background shadow-card-custom sm:px-10">
+    <figure ref={ref} className="relative overflow-hidden rounded-3xl border border-border bg-card/70 px-5 pb-6 pt-8 text-foreground shadow-card-custom backdrop-blur-xl sm:px-10">
       <style>{`@keyframes avipilot-stream { from { stroke-dashoffset: 10; } to { stroke-dashoffset: -100; } }`}</style>
       <figcaption className="relative z-10 max-w-2xl text-xl font-semibold sm:text-3xl">{heading}</figcaption>
       <div className="relative mt-6 h-[440px] sm:h-[520px]">
@@ -50,13 +50,13 @@ export default function AviPilotSpectrum({ labels, heading, pauseLabel, playLabe
           </svg>
           <span className="absolute left-1/2 top-full mt-2 -translate-x-1/2 text-sm font-bold tracking-wide sm:mt-3 sm:text-2xl">AviPilot</span>
         </div>
-        <span className="absolute left-[96%] top-1/2 h-2.5 w-2.5 -translate-x-1/2 -translate-y-1/2 rounded-full bg-background shadow-[0_0_14px_4px_rgba(255,255,255,0.55)]" aria-hidden="true" />
+        <span className="absolute left-[96%] top-1/2 h-2.5 w-2.5 -translate-x-1/2 -translate-y-1/2 rounded-full bg-foreground shadow-[0_0_14px_4px_rgba(255,255,255,0.55)]" aria-hidden="true" />
         <span className="absolute right-0 top-1/2 -translate-y-[175%] text-xs font-semibold sm:text-lg">AviSafe</span>
         <ul className="absolute inset-0 list-none p-0">
           {labels.map((label, i) => <li key={label} className="absolute left-0 flex w-[41%] -translate-y-1/2 items-center gap-2 pr-2 text-xs font-medium leading-snug sm:gap-3 sm:text-base" style={{ top: `${rowY(i) / 7}%` }}><span className="h-2 w-2 shrink-0 rounded-full" style={{ backgroundColor: bandColor(i, labels.length) }} aria-hidden="true" /><span>{label}</span></li>)}
         </ul>
       </div>
-      <button type="button" onClick={() => setRunning(value => !value)} className="rounded-full border border-background/30 px-4 py-2 text-sm font-medium transition-colors hover:bg-background/10 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-background">{running ? pauseLabel : playLabel}</button>
+      <button type="button" onClick={() => setRunning(value => !value)} className="rounded-full border border-border px-4 py-2 text-sm font-medium transition-colors hover:bg-muted/50 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-foreground">{running ? pauseLabel : playLabel}</button>
     </figure>
   );
 }

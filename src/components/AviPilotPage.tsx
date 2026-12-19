@@ -11,15 +11,15 @@ export default function AviPilotPage({ lang }: { lang: Locale }) {
   const content = AVIPILOT_CONTENT[lang];
   const contactUrl = "mailto:kontakt@avisafe.no?subject=AviPilot";
   return (
-    <main className="min-h-screen overflow-hidden bg-background pb-20 pt-28 text-foreground md:pt-36">
+    <main className="avipilot-theme min-h-screen overflow-hidden bg-background pb-20 pt-28 text-foreground md:pt-36">
       <div className="container mx-auto max-w-6xl space-y-16 px-5 md:space-y-24">
         <header className="relative max-w-3xl">
-          <div className="pointer-events-none absolute -top-24 left-0 h-80 w-80 rounded-full bg-primary/10 blur-3xl" aria-hidden="true" />
+          <div className="pointer-events-none absolute -top-24 left-0 h-80 w-80 rounded-full bg-accent/10 blur-3xl" aria-hidden="true" />
           <div className="relative">
-            <span className="inline-flex items-center gap-2 rounded-full border border-primary/20 bg-primary/10 px-4 py-2 text-sm font-medium text-foreground">
-              <span className="h-2 w-2 rounded-full bg-primary" aria-hidden="true" />{DEVELOPMENT_STATUS[lang]}
+            <span className="inline-flex items-center gap-2 rounded-full border border-border bg-card/60 px-4 py-2 text-sm font-medium text-accent">
+              <span className="h-2 w-2 rounded-full bg-accent" aria-hidden="true" />{DEVELOPMENT_STATUS[lang]}
             </span>
-            <p className="mt-6 text-sm font-semibold uppercase tracking-[0.2em] text-primary">AviPilot</p>
+            <p className="mt-6 text-sm font-semibold uppercase tracking-[0.2em] text-accent">AviPilot</p>
             <h1 className="mt-3 text-4xl font-bold leading-tight tracking-tight md:text-6xl">{content.heading}</h1>
             <p className="mt-6 text-lg leading-relaxed text-muted-foreground md:text-xl">{content.intro}</p>
             <div className="mt-8 flex flex-wrap gap-3">
@@ -35,7 +35,7 @@ export default function AviPilotPage({ lang }: { lang: Locale }) {
             <div className="grid gap-5 md:grid-cols-2 lg:grid-cols-3">
               {content.featureTitles.map((title, index) => {
                 const Icon = FEATURE_ICONS[index] ?? FileCheck2;
-                return <article key={title} className="rounded-2xl border border-border bg-card/70 p-7 shadow-card-custom backdrop-blur-xl"><div className="mb-5 inline-flex rounded-xl bg-primary/10 p-3"><Icon className="h-6 w-6 text-primary" aria-hidden="true" /></div><h3 className="text-xl font-semibold">{title}</h3><p className="mt-3 leading-relaxed text-muted-foreground">{content.featureTexts[index]}</p></article>;
+                return <article key={title} className="rounded-2xl border border-border bg-card/70 p-7 shadow-card-custom backdrop-blur-xl"><div className="mb-5 inline-flex rounded-xl bg-accent/10 p-3"><Icon className="h-6 w-6 text-accent" aria-hidden="true" /></div><h3 className="text-xl font-semibold">{title}</h3><p className="mt-3 leading-relaxed text-muted-foreground">{content.featureTexts[index]}</p></article>;
               })}
             </div>
           </SectionReveal>
