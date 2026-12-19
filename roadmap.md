@@ -1,5 +1,10 @@
 # Roadmap – AI/SEO-lesbarhet
 
+## AviPilot
+- [x] Lag produktpresentasjon basert på opplastet oversikt på alle åtte språk.
+- [x] Kontroller siden på PC og mobil.
+- [ ] Endelig produktstatus venter på svar fra Gard; utviklingsmerket beholdes foreløpig.
+
 ## Produktmeny
 - [x] Endre SMS til AviSafe og legg AviPilot og AviDock rett under i hamburgermenyen.
 - [x] Opprett og kontroller sider med «Under utvikling» på alle språk.

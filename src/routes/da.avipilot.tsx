@@ -1,9 +1,13 @@
 import { createFileRoute } from "@tanstack/react-router";
-import ProductDevelopment from "@/pages/ProductDevelopment";
+import AviPilotPage from "@/components/AviPilotPage";
+import { AVIPILOT_CONTENT } from "@/content/avipilot";
 import { productDevelopmentHead } from "@/lib/product-development";
 
 export const Route = createFileRoute("/da/avipilot")({
   staticData: { sitemap: false },
-  head: () => productDevelopmentHead("AviPilot", "da"),
-  component: () => <ProductDevelopment lang="da" />,
+  head: () => {
+    const head = productDevelopmentHead("AviPilot", "da");
+    return { ...head, meta: head.meta.map((tag) => tag.name === "description" || tag.property === "og:description" ? { ...tag, content: AVIPILOT_CONTENT.da.intro } : tag) };
+  },
+  component: () => <AviPilotPage lang="da" />,
 });
