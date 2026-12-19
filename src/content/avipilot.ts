@@ -27,7 +27,9 @@ export const AVIPILOT_CONTENT = {
       "Sjekk høydegrense, returhøyde, tapt signal, sensorer, nattlys, batteri og vind mot plan og regelverk. Sjekken gir kun varsler.",
       "Med AviSafe-appen på kontrolleren hentes flyloggene fra Pilot 2 automatisk og kobles til flyturen.",
       "Bilder fra dronen lastes automatisk opp til AviSafe, slik at mediene samles på ett sted."
-    ]
+    ],
+    "pauseAnimation": "Pause animasjonen",
+    "playAnimation": "Start animasjonen"
   },
   "en": {
     "heading": "AviSafe directly in DJI Pilot 2",
@@ -55,7 +57,9 @@ export const AVIPILOT_CONTENT = {
       "Check altitude limits, return altitude, signal loss, sensors, night lights, battery and wind against the plan and regulations. The check provides alerts only.",
       "With the AviSafe app on the controller, Pilot 2 flight logs are retrieved automatically and linked to the flight.",
       "Images from the drone are automatically uploaded to AviSafe, keeping your media in one place."
-    ]
+    ],
+    "pauseAnimation": "Pause animation",
+    "playAnimation": "Play animation"
   },
   "nl": {
     "heading": "AviSafe rechtstreeks in DJI Pilot 2",
@@ -83,7 +87,9 @@ export const AVIPILOT_CONTENT = {
       "Controleer hoogtelimiet, terugkeerhoogte, signaalverlies, sensoren, nachtverlichting, batterij en wind volgens het plan en de regelgeving. De controle geeft alleen waarschuwingen.",
       "Met de AviSafe-app op de controller worden Pilot 2-vluchtlogboeken automatisch opgehaald en aan de vlucht gekoppeld.",
       "Beelden van de drone worden automatisch naar AviSafe geüpload, zodat alle media op één plek staan."
-    ]
+    ],
+    "pauseAnimation": "Animatie pauzeren",
+    "playAnimation": "Animatie starten"
   },
   "de": {
     "heading": "AviSafe direkt in DJI Pilot 2",
@@ -111,7 +117,9 @@ export const AVIPILOT_CONTENT = {
       "Prüfen Sie Höhenlimit, Rückkehrhöhe, Signalverlust, Sensoren, Nachtbeleuchtung, Akku und Wind anhand von Plan und Vorschriften. Der Check liefert nur Warnungen.",
       "Mit der AviSafe-App auf dem Controller werden Pilot 2-Flugprotokolle automatisch abgerufen und dem Flug zugeordnet.",
       "Bilder der Drohne werden automatisch in AviSafe hochgeladen, sodass Ihre Medien an einem Ort gesammelt werden."
-    ]
+    ],
+    "pauseAnimation": "Animation pausieren",
+    "playAnimation": "Animation starten"
   },
   "da": {
     "heading": "AviSafe direkte i DJI Pilot 2",
@@ -139,7 +147,9 @@ export const AVIPILOT_CONTENT = {
       "Tjek højdegrænse, returhøjde, signaltab, sensorer, natlys, batteri og vind mod plan og regler. Tjekket giver kun advarsler.",
       "Med AviSafe-appen på controlleren hentes flyvelogger fra Pilot 2 automatisk og knyttes til flyvningen.",
       "Billeder fra dronen uploades automatisk til AviSafe, så medierne samles ét sted."
-    ]
+    ],
+    "pauseAnimation": "Sæt animationen på pause",
+    "playAnimation": "Start animationen"
   },
   "sv": {
     "heading": "AviSafe direkt i DJI Pilot 2",
@@ -167,7 +177,9 @@ export const AVIPILOT_CONTENT = {
       "Kontrollera höjdgräns, returhöjd, signalförlust, sensorer, nattljus, batteri och vind mot plan och regler. Kontrollen ger endast varningar.",
       "Med AviSafe-appen på kontrollen hämtas flygloggar från Pilot 2 automatiskt och kopplas till flygningen.",
       "Bilder från drönaren laddas automatiskt upp till AviSafe, så att medierna samlas på ett ställe."
-    ]
+    ],
+    "pauseAnimation": "Pausa animationen",
+    "playAnimation": "Starta animationen"
   },
   "fi": {
     "heading": "AviSafe suoraan DJI Pilot 2:ssa",
@@ -195,7 +207,9 @@ export const AVIPILOT_CONTENT = {
       "Tarkista korkeusraja, paluukorkeus, signaalikatkos, anturit, yövalot, akku ja tuuli suunnitelman ja sääntöjen perusteella. Tarkistus antaa vain varoituksia.",
       "Ohjaimen AviSafe-sovellus hakee Pilot 2:n lentolokit automaattisesti ja liittää ne lentoon.",
       "Droonin kuvat ladataan automaattisesti AviSafeen, jolloin media on yhdessä paikassa."
-    ]
+    ],
+    "pauseAnimation": "Keskeytä animaatio",
+    "playAnimation": "Käynnistä animaatio"
   },
   "pl": {
     "heading": "AviSafe bezpośrednio w DJI Pilot 2",
@@ -223,6 +237,8 @@ export const AVIPILOT_CONTENT = {
       "Sprawdzaj limit wysokości, wysokość powrotu, utratę sygnału, czujniki, światła nocne, baterię i wiatr względem planu i przepisów. Kontrola wyświetla wyłącznie ostrzeżenia.",
       "Aplikacja AviSafe na kontrolerze automatycznie pobiera dzienniki lotów z Pilot 2 i przypisuje je do lotu.",
       "Zdjęcia z drona są automatycznie przesyłane do AviSafe, dzięki czemu wszystkie media są w jednym miejscu."
-    ]
+    ],
+    "pauseAnimation": "Wstrzymaj animację",
+    "playAnimation": "Uruchom animację"
   }
-} satisfies Record<Locale, { heading: string; intro: string; featuresHeading: string; flowHeading: string; contactHeading: string; contactText: string; contact: string; explore: string; featureTitles: string[]; featureTexts: string[] }>;
+} satisfies Record<Locale, { pauseAnimation: string; playAnimation: string; heading: string; intro: string; featuresHeading: string; flowHeading: string; contactHeading: string; contactText: string; contact: string; explore: string; featureTitles: string[]; featureTexts: string[] }>;
