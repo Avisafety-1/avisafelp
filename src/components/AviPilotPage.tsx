@@ -2,7 +2,6 @@ import { Activity, ArrowDown, ArrowRight, FileCheck2, Images, MapPin, Route, Shi
 import AviPilotSpectrum from "@/components/AviPilotSpectrum";
 import SectionReveal from "@/components/SectionReveal";
 import { AVIPILOT_CONTENT } from "@/content/avipilot";
-import { DEVELOPMENT_STATUS } from "@/lib/product-development";
 import type { Locale } from "@/lib/locales";
 
 const FEATURE_ICONS = [Route, MapPin, Activity, TriangleAlert, ShieldCheck, FileCheck2, Images];
@@ -16,10 +15,7 @@ export default function AviPilotPage({ lang }: { lang: Locale }) {
         <header className="relative max-w-3xl">
           <div className="pointer-events-none absolute -top-24 left-0 h-80 w-80 rounded-full bg-accent/10 blur-3xl" aria-hidden="true" />
           <div className="relative">
-            <span className="inline-flex items-center gap-2 rounded-full border border-border bg-card/60 px-4 py-2 text-sm font-medium text-accent">
-              <span className="h-2 w-2 rounded-full bg-accent" aria-hidden="true" />{DEVELOPMENT_STATUS[lang]}
-            </span>
-            <p className="mt-6 text-sm font-semibold uppercase tracking-[0.2em] text-accent">AviPilot</p>
+            <p className="text-sm font-semibold uppercase tracking-[0.2em] text-accent">AviPilot</p>
             <h1 className="mt-3 text-4xl font-bold leading-tight tracking-tight md:text-6xl">{content.heading}</h1>
             <p className="mt-6 text-lg leading-relaxed text-muted-foreground md:text-xl">{content.intro}</p>
             <div className="mt-8 flex flex-wrap gap-3">

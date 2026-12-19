@@ -1,4 +1,5 @@
 import type { Locale } from "@/lib/locales";
+import { AVIPILOT_CONTENT } from "@/content/avipilot";
 
 export const DEVELOPMENT_STATUS: Record<Locale, string> = {
   no: "Under utvikling",
@@ -12,7 +13,7 @@ export const DEVELOPMENT_STATUS: Record<Locale, string> = {
 };
 
 export function productDevelopmentHead(product: "AviPilot" | "AviDock", lang: Locale) {
-  const description = `${product} — ${DEVELOPMENT_STATUS[lang]}`;
+  const description = product === "AviPilot" ? AVIPILOT_CONTENT[lang].intro : `${product} — ${DEVELOPMENT_STATUS[lang]}`;
   return {
     meta: [
       { title: `${product} | AviSafe` },
