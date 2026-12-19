@@ -1,9 +1,9 @@
 import { createFileRoute } from "@tanstack/react-router";
-import ProductDevelopment from "@/pages/ProductDevelopment";
+import AviDockPage from "@/components/AviDockPage";
 import { productDevelopmentHead } from "@/lib/product-development";
 
 export const Route = createFileRoute("/sv/avidock")({
   staticData: { sitemap: false },
   head: () => productDevelopmentHead("AviDock", "sv"),
-  component: () => <ProductDevelopment lang="sv" />,
+  component: () => <AviDockPage lang="sv" />,
 });

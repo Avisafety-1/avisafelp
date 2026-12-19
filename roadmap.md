@@ -1,5 +1,9 @@
 # Roadmap – AI/SEO-lesbarhet
 
+## AviDock
+- [x] Lag en kort produktpresentasjon på alle åtte språk med mørkt tema, arbeidsflyt, simulator og kontaktknapp.
+- [x] Kontroller siden på PC og mobil.
+
 ## AviPilot
 - [x] Fjern oppstartsguiden, omtal automatisk bildeopplasting og vis funksjonene i en omvendt lysstråleanimasjon.
 - [x] Kontroller endringen på alle språk, PC og mobil.
