@@ -1,6 +1,8 @@
 # Roadmap – AI/SEO-lesbarhet
 
 ## AviPilot
+- [x] Fjern oppstartsguiden, omtal automatisk bildeopplasting og vis funksjonene i en omvendt lysstråleanimasjon.
+- [x] Kontroller endringen på alle språk, PC og mobil.
 - [x] Lag produktpresentasjon basert på opplastet oversikt på alle åtte språk.
 - [x] Kontroller siden på PC og mobil.
 - [x] Gard har bekreftet at AviPilot fortsatt skal merkes «Under utvikling».
