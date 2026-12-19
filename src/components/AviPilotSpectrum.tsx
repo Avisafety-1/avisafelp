@@ -3,7 +3,7 @@ import { motion, useInView, useReducedMotion } from "framer-motion";
 import { bandColor } from "@/components/compliance/spectrum-colors";
 
 /** The compliance prism in reverse: feature streams converge into AviSafe. */
-export default function AviPilotSpectrum({ labels, heading, pauseLabel, playLabel }: { labels: string[]; heading: string; pauseLabel: string; playLabel: string }) {
+export default function AviPilotSpectrum({ labels, heading }: { labels: string[]; heading: string }) {
   const ref = useRef<HTMLElement>(null);
   const uid = useId().replace(/:/g, "");
   const visible = useInView(ref, { once: true, amount: 0.25 });
@@ -65,7 +65,6 @@ export default function AviPilotSpectrum({ labels, heading, pauseLabel, playLabe
           {labels.map((label, i) => <li key={label} className="absolute left-0 flex w-[41%] -translate-y-1/2 items-center gap-2 pr-2 text-xs font-medium leading-snug sm:gap-3 sm:text-base" style={{ top: `${rowY(i) / 7}%` }}><span className="h-2 w-2 shrink-0 rounded-full" style={{ backgroundColor: bandColor(i, labels.length) }} aria-hidden="true" /><span>{label}</span></li>)}
         </ul>
       </div>
-      <button type="button" onClick={() => setRunning(value => !value)} className="rounded-full border border-border px-4 py-2 text-sm font-medium transition-colors hover:bg-muted/50 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-foreground">{running ? pauseLabel : playLabel}</button>
     </figure>
   );
 }

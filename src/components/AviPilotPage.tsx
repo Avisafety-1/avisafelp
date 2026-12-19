@@ -24,7 +24,7 @@ export default function AviPilotPage({ lang }: { lang: Locale }) {
             </div>
           </div>
         </header>
-        <AviPilotSpectrum labels={content.featureTitles} heading={content.flowHeading} pauseLabel={content.pauseAnimation} playLabel={content.playAnimation} />
+        <AviPilotSpectrum labels={content.featureTitles} heading={content.flowHeading} />
         <section id="avipilot-features" className="scroll-mt-28" aria-labelledby="avipilot-features-heading">
           <SectionReveal>
             <h2 id="avipilot-features-heading" className="mb-8 text-3xl font-bold md:text-4xl">{content.featuresHeading}</h2>
