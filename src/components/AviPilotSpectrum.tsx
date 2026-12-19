@@ -37,14 +37,21 @@ export default function AviPilotSpectrum({ labels, heading, pauseLabel, playLabe
           {labels.map((label, i) => {
             const transition = reduced ? { duration: 0 } : { delay: 0.15 + i * 0.13, duration: 1.25 };
             return <g key={label}>
-              <motion.path d={stream(i)} fill="none" stroke={streamColor(i)} strokeWidth="15" opacity={i === 0 ? 0.75 : 0.5} filter={`url(#${uid}-glow)`} initial={{ pathLength: 0 }} animate={play ? { pathLength: 1 } : {}} transition={transition} />
-              <motion.path d={stream(i)} fill="none" stroke={streamColor(i)} strokeWidth={i === 0 ? 1.5 : 3} vectorEffect={i === 0 ? "non-scaling-stroke" : undefined} strokeLinecap="round" strokeLinejoin="round" initial={{ pathLength: 0 }} animate={play ? { pathLength: 1 } : {}} transition={transition} />
+              <motion.path d={stream(i)} fill="none" stroke={bandColor(i, labels.length)} strokeWidth="15" opacity="0.5" filter={`url(#${uid}-glow)`} initial={{ pathLength: 0 }} animate={play ? { pathLength: 1 } : {}} transition={transition} />
+              <motion.path d={stream(i)} fill="none" stroke={bandColor(i, labels.length)} strokeWidth="3" strokeLinecap="round" strokeLinejoin="round" initial={{ pathLength: 0 }} animate={play ? { pathLength: 1 } : {}} transition={transition} />
             </g>;
           })}
           <path d="M 800 350 L 960 350" stroke="currentColor" strokeWidth="20" strokeOpacity="0.5" filter={`url(#${uid}-glow)`} />
           <motion.path d="M 812 350 L 960 350" stroke="currentColor" strokeWidth="4" strokeLinecap="round" initial={{ pathLength: 0 }} animate={play ? { pathLength: 1 } : {}} transition={{ duration: reduced ? 0 : 0.8, delay: reduced ? 0 : 2.2 }} />
           {labels.map((label, i) => <path key={label} data-testid="avipilot-pulse" data-direction="forward" d={`${stream(i)} L 960 350`} fill="none" stroke="currentColor" strokeOpacity="0.95" strokeWidth="6" strokeLinecap="round" strokeLinejoin="round" pathLength="100" strokeDasharray="6 104" style={{ opacity: running ? 1 : 0, animation: `avipilot-stream 3.5s linear ${i * -0.5}s infinite`, animationPlayState: running && visible ? "running" : "paused" }} />)}
-          {labels.map((label, i) => i % 3 === 0 && <path key={`${label}-return`} data-testid="avipilot-return-pulse" data-direction="reverse" d={`${stream(i)} L 960 350`} fill="none" stroke={streamColor(i)} strokeOpacity="0.95" strokeWidth={i === 0 ? 2.5 : 6} vectorEffect={i === 0 ? "non-scaling-stroke" : undefined} strokeLinecap="round" strokeLinejoin="round" pathLength="100" strokeDasharray="6 104" style={{ opacity: running ? 1 : 0, animation: `avipilot-stream 4.2s linear ${-1.1 - i * 0.6}s infinite reverse`, animationPlayState: running && visible ? "running" : "paused" }} />)}
+          {labels.map((label, i) => {
+            if (i % 3 !== 0) return null;
+            const pulseStyle = { opacity: running ? 1 : 0, animation: `avipilot-stream 4.2s linear ${-1.1 - i * 0.6}s infinite reverse`, animationPlayState: running && visible ? "running" : "paused" };
+            return <g key={`${label}-return`}>
+              {i === 0 && <path data-testid="avipilot-return-glow" d={`${stream(i)} L 960 350`} fill="none" stroke={streamColor(i)} strokeOpacity="0.8" strokeWidth="6" vectorEffect="non-scaling-stroke" strokeLinecap="round" strokeLinejoin="round" pathLength="100" strokeDasharray="9 101" style={{ ...pulseStyle, filter: "drop-shadow(0 0 4px hsl(var(--accent)))" }} />}
+              <path data-testid="avipilot-return-pulse" data-direction="reverse" d={`${stream(i)} L 960 350`} fill="none" stroke={i === 0 ? "currentColor" : streamColor(i)} strokeOpacity={i === 0 ? 1 : 0.95} strokeWidth={i === 0 ? 2.5 : 6} vectorEffect={i === 0 ? "non-scaling-stroke" : undefined} strokeLinecap="round" strokeLinejoin="round" pathLength="100" strokeDasharray={i === 0 ? "9 101" : "6 104"} style={pulseStyle} />
+            </g>;
+          })}
         </svg>
         <div className="pointer-events-none absolute left-[62%] top-1/2 w-[26%] -translate-y-1/2">
           <svg viewBox="0 0 200 240" className="block w-full" aria-hidden="true">
@@ -55,7 +62,7 @@ export default function AviPilotSpectrum({ labels, heading, pauseLabel, playLabe
         <span className="absolute left-[96%] top-1/2 h-2.5 w-2.5 -translate-x-1/2 -translate-y-1/2 rounded-full bg-foreground shadow-[0_0_14px_4px_rgba(255,255,255,0.55)]" aria-hidden="true" />
         <span className="absolute right-0 top-1/2 -translate-y-[175%] text-xs font-semibold sm:text-lg">AviSafe</span>
         <ul className="absolute inset-0 list-none p-0">
-          {labels.map((label, i) => <li key={label} className="absolute left-0 flex w-[41%] -translate-y-1/2 items-center gap-2 pr-2 text-xs font-medium leading-snug sm:gap-3 sm:text-base" style={{ top: `${rowY(i) / 7}%` }}><span className="h-2 w-2 shrink-0 rounded-full" style={{ backgroundColor: streamColor(i) }} aria-hidden="true" /><span>{label}</span></li>)}
+          {labels.map((label, i) => <li key={label} className="absolute left-0 flex w-[41%] -translate-y-1/2 items-center gap-2 pr-2 text-xs font-medium leading-snug sm:gap-3 sm:text-base" style={{ top: `${rowY(i) / 7}%` }}><span className="h-2 w-2 shrink-0 rounded-full" style={{ backgroundColor: bandColor(i, labels.length) }} aria-hidden="true" /><span>{label}</span></li>)}
         </ul>
       </div>
       <button type="button" onClick={() => setRunning(value => !value)} className="rounded-full border border-border px-4 py-2 text-sm font-medium transition-colors hover:bg-muted/50 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-foreground">{running ? pauseLabel : playLabel}</button>
